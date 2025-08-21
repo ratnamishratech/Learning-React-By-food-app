@@ -1,0 +1,11 @@
+{
+  "name": "react-app",
+  "version": "1.0.0",
+  "description": "Learning React by Food Delivery App",
+  "main": "App.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "Ratna Mishra",
+  "license": "ISC"
+}
